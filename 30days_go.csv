@@ -1,0 +1,31 @@
+Date,Day,Task,Details
+2025-09-14,Sunday,Go: Intro & Environment Setup,"Set up Go, understand GOPATH, Go modules, project structure. Hello-world program. Explore online Go Playground."
+2025-09-15,Monday,"Go: Syntax, Variables, Types","Learn variables, constants, built-in types (int, float, bool, string). Practice basic input/output."
+2025-09-16,Tuesday,Go: Control Flow,"Understand if/else, switch, and for loops. Write small programs demonstrating each."
+2025-09-17,Wednesday,Go: Functions & Error Handling,"Write reusable functions, understand multiple return values. Learn Go-style errors as values. Practice defer/panic/recover."
+2025-09-18,Thursday,"Go: Arrays, Slices, Maps","Work with fixed-size arrays, dynamic slices (append, copy), and key-value maps. Practice iterating and mutating all."
+2025-09-19,Friday,Go: Structs & Methods,Create custom data types with structs. Attach methods using value/pointer receivers.
+2025-09-20,Saturday,Go: Interfaces & Composition,"Understand Go interfaces, duck typing, and code composition over inheritance."
+2025-09-21,Sunday,"Go: Packages, Modules, Dependency Management","Explore stdlib and third-party packages. Learn go.mod, go get, versioning, structure larger codebases into packages."
+2025-09-22,Monday,Go: File I/O & JSON,Read and write files. Parse/write JSON using encoding/json. Handle file and JSON errors.
+2025-09-23,Tuesday,Go: Unit Testing & Code Coverage,"Write tests with the testing package. Run tests, use table-driven tests, generate coverage reports."
+2025-09-24,Wednesday,Go Project 1: CLI Calculator,"Build a terminal calculator using functions & error handling. Input/Output, math operations."
+2025-09-25,Thursday,Go Project 2: Word Counter,"Create a CLI tool that counts word/char frequency from a file or input string. Practice file I/O, maps."
+2025-09-26,Friday,Go Project 3: To-Do List JSON App,"Command-line to-do manager. Store/load tasks as JSON. Practice slices, JSON & file handling."
+2025-09-27,Saturday,Go: Concurrency with Goroutines,Use goroutines to run code concurrently. Learn Go's lightweight thread model. See race conditions.
+2025-09-28,Sunday,Go: Channels for Communication,Pass data safely between goroutines with buffered and unbuffered channels. Use the select statement.
+2025-09-29,Monday,Go: Mutex & Sync Primitives,Understand mutexes and WaitGroup from sync package to manage concurrent state safely.
+2025-09-30,Tuesday,Go Project 4: Concurrent File Downloader,"Write a tool to download multiple files concurrently using goroutines, channels, and WaitGroups."
+2025-10-01,Wednesday,Go Project 5: Simple Web Server,Build a basic HTTP server with net/http. Serve static files and simple GET/POST endpoints.
+2025-10-02,Thursday,Go: Advanced Error Handling & Wrapping,"Handle nested errors with errors.Is/As, fmt.Errorf. Build custom error types."
+2025-10-03,Friday,Go: Reflection & Struct Tags,Use reflect for dynamic code. Read struct tags for JSON and validation use cases.
+2025-10-04,Saturday,"Go: Logging, Profiling, Benchmarking","Use log, testing/benchmark, and pprof for production-readiness. Profile for performance bottlenecks."
+2025-10-05,Sunday,Go Project 6: RESTful API for Task List,"Build a production-style REST API for tasks with net/http & JSON. Use Gorilla Mux, add struct validation, error logging, and documentation."
+2025-10-06,Monday,Go Project 7: Background Job Queue,"Implement a simple job queue runner: launch jobs in background, handle completion, report status. Use goroutines, channels, and sync primitives."
+2025-10-07,Tuesday,Go: Secure Configuration & Secrets Mgmt,"Store secrets in env variables, config files with Viper or os. Secure credentials for local and cloud work."
+2025-10-08,Wednesday,Go: Dependency Injection & Modularization,"Architect larger Go apps for testability and maintainability, using dependency injection and separation of concerns."
+2025-10-09,Thursday,Go: Third-Party Libraries & Package Mgmt,"Discover and use popular libraries: mux, zap, viper, cobra CLI. Manage complex dependencies with modules."
+2025-10-10,Friday,Go: Building for Docker & Cloud,"Cross-compile Go binaries, build and run Docker images, set up basic CI for cloud deployment."
+2025-10-11,Saturday,Go Project 8: CLI Application with Cobra & Viper,Scaffold a feature-rich CLI with subcommands (Cobra) and config/secrets (Viper). Add logging.
+2025-10-12,Sunday,Go Project 9: Production-Ready REST API,"Polish the task API: modular structure, middleware for logging/auth, config via env, Dockerfile, deployable to cloud."
+2025-10-13,Monday,Go Project 10: Concurrent Web Crawler,"Write a concurrent crawler to fetch and summarize multiple websites. Use goroutines, channels, and error-handled HTTP requests. Output results to JSON or DB."
